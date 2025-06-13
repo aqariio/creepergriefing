@@ -1,14 +1,14 @@
 {
-	"required": true,
-	"minVersion": "0.8",
-	"package": "aqario.creepergriefing.mixin",
-	"compatibilityLevel": "JAVA_17",
-	"mixins": [
-    "WorldMixin"
+  "required": true,
+  "minVersion": "0.8",
+  "package": "aqario.creepergriefing.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ServerWorldMixin"
   ],
-	"client": [
+  "client": [
   ],
-	"injectors": {
-		"defaultRequire": 1
-	}
+  "injectors": {
+    "defaultRequire": 1
+  }
 }

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "creepergriefing",
+  "version": "${version}",
+  "name": "creeperGriefing",
+  "description": "Lightweight server side mod that adds a gamerule for creeper griefing",
+  "authors": [
+    "aqario"
+  ],
+  "contact": {
+    "sources": "https://github.com/aqariio/creepergriefing"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/creepergriefing/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "aqario.creepergriefing.CreeperGriefing"
+    ]
+  },
+  "mixins": [
+    "creepergriefing.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": ">=1.21.5",
+    "fabric-api": ">=${fabric_version}"
+  }
+}
