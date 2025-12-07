@@ -1,10 +1,11 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "aqario.creepergriefing.mixin",
+  "package": "aqario.notenoughrules.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "ServerWorldMixin"
+    "ServerChunkCacheMixin",
+    "ServerLevelMixin"
   ],
   "client": [
   ],
